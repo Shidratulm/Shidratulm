@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Shidratul Muntaha 👋
 
-<!--
-**Shidratulm/Shidratulm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Electrical Engineering student interested in software, embedded systems, and engineering projects.
 
-Here are some ideas to get you started:
+## Tech Stack
+- Python
+- Java
+- C
+- MATLAB
+- Verilog/VHDL
+- Arduino
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shidratulm&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shidratulm&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Shidratulm&theme=tokyonight)
